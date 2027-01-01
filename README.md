@@ -35,3 +35,4 @@ markdown
 * 🌐 **Услуга:** [Заказать внедрение Битрикс24 под ключ](https://crmagic.ru/vnedrenie-bitrix24/)
 * 🏠 **Главный сайт:** [Студия автоматизации бизнеса CRMagic](https://crmagic.ru/)
 * Mos.ru: [Mos.ru](https://hub.mos.ru/crmagic/crmagic-vnedrenie-bitriks24)
+* Twitter: [X.com](https://x.com/crmagic_ru/)
